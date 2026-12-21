@@ -111,10 +111,6 @@ def build(mod,cp,classes,output):
         compile_sources(ROOT/'src/buildcraftclient',[target,client_api(),*jei_api(),*cp])
         compile_sources(ROOT/'src/overlay',[target,client_api(),*probe_api(),*cp])
     roots=[target,ROOT/'resources'/mod]
-    cache=ROOT/'generated'/(mod+'-resources.zip')
-    use_cache=cache.exists() and '--full' not in sys.argv
-    if mod in ('ic2','buildcraft') and not use_cache:
-        roots.append(ROOT/'generated'/mod if (ROOT/'generated'/mod).is_dir() else ROOT/'buildcraft-content/resources')
     with zipfile.ZipFile(output,'w',zipfile.ZIP_DEFLATED,compresslevel=9) as z:
         def put(name,data):
             entry=zipfile.ZipInfo(name,(2026,12,8,0,0,0))
@@ -159,11 +155,13 @@ def build(mod,cp,classes,output):
                 if rel in z.NameToInfo: raise ValueError('duplicate resource '+rel)
                 if f.suffix=='.json':json.loads(f.read_text('utf-8'))
                 put(rel,f.read_bytes())
-        if use_cache:
-            with zipfile.ZipFile(cache) as resources:
-                for rel in resources.namelist():
-                    if rel in z.NameToInfo:raise ValueError('duplicate resource '+rel)
-                    put(rel,resources.read(rel))
+        if mod in ('ic2','buildcraft'):
+            # The published pair is the resource baseline for this source tag.
+            # Only assets and data come from it. All game classes are compiled above.
+            with zipfile.ZipFile(ROOT/'mods'/JARS[mod]) as baseline:
+                for rel in baseline.namelist():
+                    if rel.endswith('.class') or rel in z.NameToInfo:continue
+                    put(rel,baseline.read(rel))
         assert 'META-INF/neoforge.mods.toml' in z.namelist()
     print(mod,output.stat().st_size,flush=True)
     cp.insert(0,target)
@@ -181,8 +179,8 @@ if __name__=='__main__':
     run='--test' in sys.argv or tuned or bench or classic or rf or overlay or cold
     if bench and (tuned or '--solo' in sys.argv):raise ValueError('--bench requires both mods with their defaults')
     solo='--solo' in sys.argv
-    dist=ROOT/'mods'
-    dist.mkdir(exist_ok=True)
+    dist=ROOT/'mods' if '--dist' in sys.argv else ROOT/'build/mods'
+    dist.mkdir(exist_ok=True,parents=True)
     stage=DEV/'cold' if cold else DEV/'overlays' if overlay else DEV/'tuned' if tuned else DEV/'classic' if classic else DEV/'rf' if rf else SERVER
     if run:
         # Only the disposable GameTest directories under .dev. Regenerate defaults on every
