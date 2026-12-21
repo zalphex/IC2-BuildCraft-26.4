@@ -1,0 +1,14 @@
+{
+  "type": "buildcraft:assembly",
+  "ingredients": [
+    {
+      "ingredient": "minecraft:blue_wool",
+      "count": 1
+    }
+  ],
+  "energy_mj": 82,
+  "result": {
+    "id": "minecraft:bookshelf",
+    "count": 2
+  }
+}

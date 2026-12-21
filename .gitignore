@@ -1,0 +1,18 @@
+# Local game, build products, user-supplied originals and generated content
+.dev/
+originals/
+generated/
+mods/
+builder/
+*.jar
+*.class
+*.zip
+*.log
+*.pyc
+__pycache__/
+verification/*.tsv
+verification/*.xml
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

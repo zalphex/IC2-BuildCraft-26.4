@@ -1,0 +1,370 @@
+{
+  "structure": {
+    "kind": "structure",
+    "material": "structure",
+    "field": "structure",
+    "rate": 0,
+    "parameter": 0,
+    "receive": false
+  },
+  "wood_item": {
+    "kind": "item",
+    "material": "wood",
+    "field": "woodItem",
+    "rate": 0,
+    "parameter": 0,
+    "receive": false
+  },
+  "wood_fluid": {
+    "kind": "fluid",
+    "material": "wood",
+    "field": "woodFluid",
+    "rate": 10,
+    "parameter": 10,
+    "receive": false
+  },
+  "wood_power": {
+    "kind": "power",
+    "material": "wood",
+    "field": "woodPower",
+    "rate": 16,
+    "parameter": 128,
+    "receive": true
+  },
+  "wood_rf": {
+    "kind": "rf",
+    "material": "wood",
+    "field": "woodRf",
+    "rate": 160,
+    "parameter": 0,
+    "receive": true
+  },
+  "stone_item": {
+    "kind": "item",
+    "material": "stone",
+    "field": "stoneItem",
+    "rate": 0,
+    "parameter": 0,
+    "receive": false
+  },
+  "stone_fluid": {
+    "kind": "fluid",
+    "material": "stone",
+    "field": "stoneFluid",
+    "rate": 20,
+    "parameter": 10,
+    "receive": false
+  },
+  "stone_power": {
+    "kind": "power",
+    "material": "stone",
+    "field": "stonePower",
+    "rate": 8,
+    "parameter": 32,
+    "receive": false
+  },
+  "stone_rf": {
+    "kind": "rf",
+    "material": "stone",
+    "field": "stoneRf",
+    "rate": 80,
+    "parameter": 0,
+    "receive": false
+  },
+  "cobblestone_item": {
+    "kind": "item",
+    "material": "cobblestone",
+    "field": "cobbleItem",
+    "rate": 0,
+    "parameter": 0,
+    "receive": false
+  },
+  "cobblestone_fluid": {
+    "kind": "fluid",
+    "material": "cobblestone",
+    "field": "cobbleFluid",
+    "rate": 10,
+    "parameter": 10,
+    "receive": false
+  },
+  "cobblestone_power": {
+    "kind": "power",
+    "material": "cobblestone",
+    "field": "cobblePower",
+    "rate": 4,
+    "parameter": 16,
+    "receive": false
+  },
+  "cobblestone_rf": {
+    "kind": "rf",
+    "material": "cobblestone",
+    "field": "cobbleRf",
+    "rate": 40,
+    "parameter": 0,
+    "receive": false
+  },
+  "quartz_item": {
+    "kind": "item",
+    "material": "quartz",
+    "field": "quartzItem",
+    "rate": 0,
+    "parameter": 0,
+    "receive": false
+  },
+  "quartz_fluid": {
+    "kind": "fluid",
+    "material": "quartz",
+    "field": "quartzFluid",
+    "rate": 40,
+    "parameter": 10,
+    "receive": false
+  },
+  "quartz_power": {
+    "kind": "power",
+    "material": "quartz",
+    "field": "quartzPower",
+    "rate": 32,
+    "parameter": 32,
+    "receive": false
+  },
+  "quartz_rf": {
+    "kind": "rf",
+    "material": "quartz",
+    "field": "quartzRf",
+    "rate": 320,
+    "parameter": 0,
+    "receive": false
+  },
+  "gold_item": {
+    "kind": "item",
+    "material": "gold",
+    "field": "goldItem",
+    "rate": 0,
+    "parameter": 0,
+    "receive": false
+  },
+  "gold_fluid": {
+    "kind": "fluid",
+    "material": "gold",
+    "field": "goldFluid",
+    "rate": 80,
+    "parameter": 2,
+    "receive": false
+  },
+  "gold_power": {
+    "kind": "power",
+    "material": "gold",
+    "field": "goldPower",
+    "rate": 128,
+    "parameter": 32,
+    "receive": false
+  },
+  "gold_rf": {
+    "kind": "rf",
+    "material": "gold",
+    "field": "goldRf",
+    "rate": 1280,
+    "parameter": 0,
+    "receive": false
+  },
+  "sandstone_item": {
+    "kind": "item",
+    "material": "sandstone",
+    "field": "sandstoneItem",
+    "rate": 0,
+    "parameter": 0,
+    "receive": false
+  },
+  "sandstone_fluid": {
+    "kind": "fluid",
+    "material": "sandstone",
+    "field": "sandstoneFluid",
+    "rate": 20,
+    "parameter": 10,
+    "receive": false
+  },
+  "sandstone_power": {
+    "kind": "power",
+    "material": "sandstone",
+    "field": "sandstonePower",
+    "rate": 16,
+    "parameter": 32,
+    "receive": false
+  },
+  "sandstone_rf": {
+    "kind": "rf",
+    "material": "sandstone",
+    "field": "sandstoneRf",
+    "rate": 160,
+    "parameter": 0,
+    "receive": false
+  },
+  "iron_item": {
+    "kind": "item",
+    "material": "iron",
+    "field": "ironItem",
+    "rate": 0,
+    "parameter": 0,
+    "receive": false
+  },
+  "iron_fluid": {
+    "kind": "fluid",
+    "material": "iron",
+    "field": "ironFluid",
+    "rate": 40,
+    "parameter": 10,
+    "receive": false
+  },
+  "diamond_item": {
+    "kind": "item",
+    "material": "diamond",
+    "field": "diamondItem",
+    "rate": 0,
+    "parameter": 0,
+    "receive": false
+  },
+  "diamond_fluid": {
+    "kind": "fluid",
+    "material": "diamond",
+    "field": "diamondFluid",
+    "rate": 80,
+    "parameter": 10,
+    "receive": false
+  },
+  "iron_power": {
+    "kind": "power",
+    "material": "iron",
+    "field": "ironPower",
+    "rate": 32,
+    "parameter": 32,
+    "receive": false
+  },
+  "diamond_power": {
+    "kind": "power",
+    "material": "diamond",
+    "field": "diamondPower",
+    "rate": 256,
+    "parameter": 32,
+    "receive": false
+  },
+  "iron_rf": {
+    "kind": "rf",
+    "material": "iron",
+    "field": "ironRf",
+    "rate": 320,
+    "parameter": 0,
+    "receive": false
+  },
+  "diamond_rf": {
+    "kind": "rf",
+    "material": "diamond",
+    "field": "diamondRf",
+    "rate": 2560,
+    "parameter": 0,
+    "receive": false
+  },
+  "diamond_wood_item": {
+    "kind": "item",
+    "material": "diamond_wood",
+    "field": "diaWoodItem",
+    "rate": 0,
+    "parameter": 0,
+    "receive": false
+  },
+  "diamond_wood_fluid": {
+    "kind": "fluid",
+    "material": "diamond_wood",
+    "field": "diaWoodFluid",
+    "rate": 80,
+    "parameter": 10,
+    "receive": false
+  },
+  "diamond_wood_power": {
+    "kind": "power",
+    "material": "diamond_wood",
+    "field": "diaWoodPower",
+    "rate": 256,
+    "parameter": 32,
+    "receive": true
+  },
+  "diamond_wood_rf": {
+    "kind": "rf",
+    "material": "diamond_wood",
+    "field": "diaWoodRf",
+    "rate": 2560,
+    "parameter": 0,
+    "receive": true
+  },
+  "clay_item": {
+    "kind": "item",
+    "material": "clay",
+    "field": "clayItem",
+    "rate": 0,
+    "parameter": 0,
+    "receive": false
+  },
+  "clay_fluid": {
+    "kind": "fluid",
+    "material": "clay",
+    "field": "clayFluid",
+    "rate": 40,
+    "parameter": 10,
+    "receive": false
+  },
+  "void_item": {
+    "kind": "item",
+    "material": "void",
+    "field": "voidItem",
+    "rate": 0,
+    "parameter": 0,
+    "receive": false
+  },
+  "void_fluid": {
+    "kind": "fluid",
+    "material": "void",
+    "field": "voidFluid",
+    "rate": 80,
+    "parameter": 10,
+    "receive": false
+  },
+  "obsidian_item": {
+    "kind": "item",
+    "material": "obsidian",
+    "field": "obsidianItem",
+    "rate": 0,
+    "parameter": 0,
+    "receive": false
+  },
+  "lapis_item": {
+    "kind": "item",
+    "material": "lapis",
+    "field": "lapisItem",
+    "rate": 0,
+    "parameter": 0,
+    "receive": false
+  },
+  "daizuli_item": {
+    "kind": "item",
+    "material": "daizuli",
+    "field": "daizuliItem",
+    "rate": 0,
+    "parameter": 0,
+    "receive": false
+  },
+  "emzuli_item": {
+    "kind": "item",
+    "material": "emzuli",
+    "field": "emzuliItem",
+    "rate": 0,
+    "parameter": 0,
+    "receive": false
+  },
+  "stripes_item": {
+    "kind": "item",
+    "material": "stripes",
+    "field": "stripesItem",
+    "rate": 0,
+    "parameter": 0,
+    "receive": false
+  }
+}

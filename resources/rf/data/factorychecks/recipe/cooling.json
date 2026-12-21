@@ -1,0 +1,7 @@
+{
+  "type": "buildcraft:cooling",
+  "input": "ic2:steam",
+  "output": "ic2:distilled_water",
+  "before": 2,
+  "after": 0
+}

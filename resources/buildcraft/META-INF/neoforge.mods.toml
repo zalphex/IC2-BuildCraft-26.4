@@ -1,0 +1,28 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="See LICENSE.BUILDCRAFT for original BuildCraft content"
+[[mixins]]
+config="buildcraft.mixins.json"
+[[mods]]
+modId="buildcraft"
+version="0.2.1"
+displayName="BuildCraft · IC2 Add-on"
+authors="Local adaptation"
+credits="SpaceToad and the BuildCraft Team"
+description="Unofficial partial adaptation. Item and fluid transport, engines and quarry for IC2."
+[[dependencies.buildcraft]]
+modId="ic2"
+type="required"
+versionRange="[0.2.1,0.3)"
+ordering="AFTER"
+side="BOTH"
+[[dependencies.buildcraft]]
+modId="minecraft"
+type="required"
+versionRange="[26.4]"
+side="BOTH"
+[[dependencies.buildcraft]]
+modId="neoforge"
+type="required"
+versionRange="[26.4.0.34-beta,26.4.1)"
+side="BOTH"

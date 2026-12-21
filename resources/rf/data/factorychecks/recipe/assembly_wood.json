@@ -1,0 +1,18 @@
+{
+  "type": "buildcraft:assembly",
+  "ingredients": [
+    {
+      "ingredient": "#minecraft:logs",
+      "count": 3
+    },
+    {
+      "ingredient": "minecraft:oak_log",
+      "count": 3
+    }
+  ],
+  "energy_mj": 64,
+  "result": {
+    "id": "minecraft:bookshelf",
+    "count": 2
+  }
+}

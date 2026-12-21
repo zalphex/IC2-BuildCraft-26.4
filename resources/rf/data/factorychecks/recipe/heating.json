@@ -1,0 +1,7 @@
+{
+  "type": "buildcraft:heating",
+  "input": "ic2:biomass",
+  "output": "ic2:biogas",
+  "before": -1,
+  "after": 1
+}

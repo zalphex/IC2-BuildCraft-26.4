@@ -1,0 +1,1 @@
+{"type":"minecraft:function","environment":"minecraft:default","function":"factorychecks:working_chunks","structure":"factorychecks:lab","max_ticks":10000,"setup_ticks":1,"required":true}

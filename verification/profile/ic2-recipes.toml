@@ -1,0 +1,6 @@
+allowCoinCrafting = false
+disable = ["ic2:forge_hammer"]
+purge = ["minecraft:paper","ic2:circuit"]
+requireIc2Circuits = true
+smeltToIc2Items = true
+disableEnderChest = true

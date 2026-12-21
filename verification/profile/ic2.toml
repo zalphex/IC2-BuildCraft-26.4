@@ -1,0 +1,44 @@
+# Only used with build.py --tuned in the isolated GameTest directory.
+[misc]
+additionalValuableOres = ["minecraft:granite","#factorychecks:survey","OreDict:plankWood","minecraft:stone@3"]
+quantumSpeedOnSprint = false
+roundEnetLoss = false
+allowBurningScrap = false
+[recipes]
+jetpackAttachmentBlacklist = ["minecraft:iron_chestplate"]
+[agriculture]
+disabledCrops = ["ic2:weed","ic2:wheat","ic2:redwheat"]
+[balance]
+minerDischargeTier = 4
+recyclerBlacklist = ["OreDict:ingotTin", "#factorychecks:keep", "IC2:crafting#advanced_circuit", "minecraft:log@*"]
+massFabricatorTier = 2
+matterFabricatorTier = 1
+uuEnergyFactor = 0.0005
+watermillAutomation = true
+[balance.generator]
+Kinetic = 2.0
+Stirling = 1.5
+semiFluidBiomass = 0.0
+[balance.heatgenerator]
+semiFluidBiogas = 2.0
+solid = 0.5
+radioisotope = 0.5
+electric = 2.0
+[balance.kineticgenerator]
+manual = 2.0
+electric = 1.5
+steam = 1.5
+[balance.fluidconversion]
+heatExchangerLava = 0.5
+heatExchangerHotCoolant = 1.5
+heatExchangerWater = 3.0
+[balance.steamRepressurizer]
+steamPerSteam = 21
+steamPerSuperSteam = 39
+[balance.fermenter]
+need_amount_biomass_per_run = 30
+output_amount_biogas_per_run = 120
+hU_per_run = 200
+biomass_per_fertilizier = 90
+[compat]
+enableBuildcraftFuels = false

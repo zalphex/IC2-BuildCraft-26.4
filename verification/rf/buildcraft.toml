@@ -1,0 +1,10 @@
+[general]
+powerMode = "DISPLAY_RF"
+mjPerRf = 0.05004
+
+[energy]
+enableRfEngine = true
+enableMjDynamo = true
+
+[events]
+christmas_chocolate = "ENABLED"

@@ -1,0 +1,141 @@
+{
+  "fuels": {
+    "fuel_gaseous": [
+      8,
+      1875,
+      0
+    ],
+    "fuel_light": [
+      6,
+      15000,
+      0
+    ],
+    "fuel_dense": [
+      4,
+      90000,
+      0
+    ],
+    "fuel_mixed_light": [
+      3,
+      10000,
+      0
+    ],
+    "fuel_mixed_heavy": [
+      5,
+      19200,
+      0
+    ],
+    "oil_dense": [
+      4,
+      30000,
+      500
+    ],
+    "oil_distilled": [
+      1,
+      37500,
+      0
+    ],
+    "oil_heavy": [
+      2,
+      40000,
+      333
+    ],
+    "oil": [
+      3,
+      10000,
+      125
+    ]
+  },
+  "distill": [
+    [
+      "buildcraft:oil",
+      8,
+      "buildcraft:fuel_gaseous",
+      16,
+      "buildcraft:oil_heavy",
+      3,
+      32000000
+    ],
+    [
+      "buildcraft:oil_heat_1",
+      4,
+      "buildcraft:fuel_mixed_light_heat_1",
+      5,
+      "buildcraft:oil_dense_heat_1",
+      1,
+      8000000
+    ],
+    [
+      "buildcraft:oil_heat_2",
+      8,
+      "buildcraft:oil_distilled_heat_2",
+      8,
+      "buildcraft:oil_residue_heat_2",
+      1,
+      12000000
+    ],
+    [
+      "buildcraft:oil_distilled",
+      8,
+      "buildcraft:fuel_gaseous",
+      16,
+      "buildcraft:fuel_mixed_heavy",
+      5,
+      24000000
+    ],
+    [
+      "buildcraft:oil_distilled_heat_1",
+      4,
+      "buildcraft:fuel_mixed_light_heat_1",
+      5,
+      "buildcraft:fuel_dense_heat_1",
+      1,
+      8000000
+    ],
+    [
+      "buildcraft:fuel_mixed_light",
+      5,
+      "buildcraft:fuel_gaseous",
+      8,
+      "buildcraft:fuel_light",
+      2,
+      12000000
+    ],
+    [
+      "buildcraft:oil_heavy_heat_1",
+      3,
+      "buildcraft:fuel_light_heat_1",
+      4,
+      "buildcraft:oil_dense_heat_1",
+      2,
+      16000000
+    ],
+    [
+      "buildcraft:oil_heavy_heat_2",
+      3,
+      "buildcraft:fuel_mixed_heavy_heat_2",
+      5,
+      "buildcraft:oil_residue_heat_2",
+      1,
+      12000000
+    ],
+    [
+      "buildcraft:fuel_mixed_heavy_heat_1",
+      5,
+      "buildcraft:fuel_light_heat_1",
+      4,
+      "buildcraft:fuel_dense_heat_1",
+      2,
+      16000000
+    ],
+    [
+      "buildcraft:oil_dense_heat_2",
+      2,
+      "buildcraft:fuel_dense_heat_2",
+      2,
+      "buildcraft:oil_residue_heat_2",
+      1,
+      12000000
+    ]
+  ]
+}

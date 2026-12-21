@@ -1,0 +1,19 @@
+{
+  "type": "buildcraft:integration",
+  "center": {
+    "ingredient": "minecraft:compass"
+  },
+  "ingredients": [
+    {
+      "ingredient": "#minecraft:planks"
+    },
+    {
+      "ingredient": "minecraft:oak_planks",
+      "count": 2
+    }
+  ],
+  "energy_mj": 128,
+  "result": {
+    "id": "minecraft:clock"
+  }
+}

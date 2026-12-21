@@ -1,0 +1,8 @@
+{
+  "type": "buildcraft:combustion",
+  "input": "ic2:biogas",
+  "mj_per_tick": 1.75,
+  "ticks_per_bucket": 2500,
+  "residue": "ic2:distilled_water",
+  "residue_mb": 250
+}

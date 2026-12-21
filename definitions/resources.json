@@ -1,0 +1,82 @@
+{
+  "basalt": [
+    20.0,
+    45.0,
+    false
+  ],
+  "copper_ore": [
+    3.0,
+    5.0,
+    false
+  ],
+  "lead_ore": [
+    2.0,
+    4.0,
+    false
+  ],
+  "tin_ore": [
+    3.0,
+    5.0,
+    false
+  ],
+  "uranium_ore": [
+    4.0,
+    6.0,
+    false
+  ],
+  "bronze_block": [
+    5.0,
+    10.0,
+    true
+  ],
+  "copper_block": [
+    4.0,
+    10.0,
+    true
+  ],
+  "lead_block": [
+    4.0,
+    10.0,
+    true
+  ],
+  "steel_block": [
+    8.0,
+    10.0,
+    true
+  ],
+  "tin_block": [
+    4.0,
+    10.0,
+    true
+  ],
+  "uranium_block": [
+    6.0,
+    10.0,
+    true
+  ],
+  "reinforced_stone": [
+    80.0,
+    180.0,
+    false
+  ],
+  "machine": [
+    5.0,
+    10.0,
+    true
+  ],
+  "advanced_machine": [
+    8.0,
+    10.0,
+    true
+  ],
+  "reactor_vessel": [
+    40.0,
+    90.0,
+    false
+  ],
+  "silver_block": [
+    4.0,
+    10.0,
+    true
+  ]
+}

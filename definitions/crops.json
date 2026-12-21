@@ -1,0 +1,1307 @@
+{
+  "weed": {
+    "group": "unique",
+    "author": "IC2 Team",
+    "properties": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      5
+    ],
+    "traits": [
+      "Weed",
+      "Bad"
+    ],
+    "max": 5,
+    "product": "",
+    "after": 1,
+    "harvest": 1,
+    "speed": 200,
+    "special": [],
+    "root": ""
+  },
+  "wheat": {
+    "group": "vanilla",
+    "author": "Notch",
+    "properties": [
+      1,
+      0,
+      4,
+      0,
+      0,
+      2
+    ],
+    "traits": [
+      "Yellow",
+      "Food",
+      "Wheat"
+    ],
+    "max": 7,
+    "product": "wheat",
+    "after": 2,
+    "harvest": 7,
+    "speed": 200,
+    "special": [],
+    "root": ""
+  },
+  "pumpkin": {
+    "group": "vanilla",
+    "author": "Notch",
+    "properties": [
+      1,
+      0,
+      1,
+      0,
+      3,
+      1
+    ],
+    "traits": [
+      "Orange",
+      "Decoration",
+      "Stem"
+    ],
+    "max": 4,
+    "product": "pumpkin",
+    "after": 3,
+    "harvest": 4,
+    "speed": 200,
+    "special": [],
+    "root": ""
+  },
+  "melon": {
+    "group": "vanilla",
+    "author": "Chao",
+    "properties": [
+      2,
+      0,
+      4,
+      0,
+      2,
+      0
+    ],
+    "traits": [
+      "Green",
+      "Food",
+      "Stem"
+    ],
+    "max": 4,
+    "product": "melon_slice",
+    "after": 3,
+    "harvest": 4,
+    "speed": 200,
+    "special": [],
+    "root": ""
+  },
+  "venomilia": {
+    "group": "unique",
+    "author": "raGan",
+    "properties": [
+      3,
+      3,
+      1,
+      3,
+      3,
+      3
+    ],
+    "traits": [
+      "Purple",
+      "Flower",
+      "Tulip",
+      "Poison"
+    ],
+    "max": 6,
+    "product": "purple_dye",
+    "after": 3,
+    "harvest": 4,
+    "speed": 200,
+    "special": [],
+    "root": ""
+  },
+  "reed": {
+    "group": "unique",
+    "author": "Notch",
+    "properties": [
+      2,
+      0,
+      0,
+      1,
+      0,
+      2
+    ],
+    "traits": [
+      "Reed"
+    ],
+    "max": 3,
+    "product": "sugar_cane",
+    "after": 1,
+    "harvest": 3,
+    "speed": 200,
+    "special": [],
+    "root": ""
+  },
+  "stickreed": {
+    "group": "unique",
+    "author": "raa1337",
+    "properties": [
+      4,
+      2,
+      0,
+      1,
+      0,
+      1
+    ],
+    "traits": [
+      "Reed",
+      "Resin"
+    ],
+    "max": 4,
+    "product": "ic2:resin",
+    "after": 1,
+    "harvest": 4,
+    "speed": 200,
+    "special": [],
+    "root": ""
+  },
+  "cocoa": {
+    "group": "unique",
+    "author": "Notch",
+    "properties": [
+      3,
+      1,
+      3,
+      0,
+      4,
+      0
+    ],
+    "traits": [
+      "Brown",
+      "Food",
+      "Stem"
+    ],
+    "max": 4,
+    "product": "cocoa_beans",
+    "after": 3,
+    "harvest": 4,
+    "speed": 200,
+    "special": [],
+    "root": ""
+  },
+  "flax": {
+    "group": "unique",
+    "author": "Eloraam",
+    "properties": [
+      2,
+      1,
+      1,
+      2,
+      0,
+      1
+    ],
+    "traits": [
+      "Silk",
+      "Vine",
+      "Addictive"
+    ],
+    "max": 4,
+    "product": "string",
+    "after": 1,
+    "harvest": 4,
+    "speed": 200,
+    "special": [],
+    "root": ""
+  },
+  "redwheat": {
+    "group": "unique",
+    "author": "raa1337",
+    "properties": [
+      6,
+      3,
+      0,
+      0,
+      2,
+      0
+    ],
+    "traits": [
+      "Red",
+      "Redstone",
+      "Wheat"
+    ],
+    "max": 7,
+    "product": "redstone",
+    "after": 2,
+    "harvest": 7,
+    "speed": 200,
+    "special": [],
+    "root": ""
+  },
+  "nether_wart": {
+    "group": "unique",
+    "author": "Notch",
+    "properties": [
+      5,
+      4,
+      2,
+      0,
+      2,
+      1
+    ],
+    "traits": [
+      "Red",
+      "Nether",
+      "Ingredient",
+      "Soulsand"
+    ],
+    "max": 3,
+    "product": "nether_wart",
+    "after": 1,
+    "harvest": 3,
+    "speed": 200,
+    "special": [],
+    "root": ""
+  },
+  "terra_wart": {
+    "group": "unique",
+    "author": "IC2 Team",
+    "properties": [
+      5,
+      2,
+      4,
+      0,
+      3,
+      0
+    ],
+    "traits": [
+      "Blue",
+      "Aether",
+      "Consumable",
+      "Snow"
+    ],
+    "max": 3,
+    "product": "ic2:terra_wart",
+    "after": 1,
+    "harvest": 3,
+    "speed": 200,
+    "special": [],
+    "root": ""
+  },
+  "coffee": {
+    "group": "unique",
+    "author": "Snoochy",
+    "properties": [
+      7,
+      1,
+      4,
+      1,
+      2,
+      0
+    ],
+    "traits": [
+      "Leaves",
+      "Ingredient",
+      "Beans"
+    ],
+    "max": 5,
+    "product": "ic2:coffee_beans",
+    "after": 3,
+    "harvest": 5,
+    "speed": 200,
+    "special": [],
+    "root": ""
+  },
+  "hops": {
+    "group": "unique",
+    "author": "IC2 Team",
+    "properties": [
+      5,
+      2,
+      2,
+      0,
+      1,
+      1
+    ],
+    "traits": [
+      "Green",
+      "Ingredient",
+      "Wheat"
+    ],
+    "max": 7,
+    "product": "ic2:hops",
+    "after": 3,
+    "harvest": 7,
+    "speed": 200,
+    "special": [],
+    "root": ""
+  },
+  "carrots": {
+    "group": "vanilla",
+    "author": "Notch",
+    "properties": [
+      2,
+      0,
+      4,
+      0,
+      0,
+      2
+    ],
+    "traits": [
+      "Orange",
+      "Food",
+      "Carrots"
+    ],
+    "max": 3,
+    "product": "carrot",
+    "after": 1,
+    "harvest": 3,
+    "speed": 200,
+    "special": [],
+    "root": ""
+  },
+  "potato": {
+    "group": "unique",
+    "author": "IC2 Team",
+    "properties": [
+      2,
+      0,
+      4,
+      0,
+      0,
+      2
+    ],
+    "traits": [
+      "Yellow",
+      "Food",
+      "Potato"
+    ],
+    "max": 4,
+    "product": "potato",
+    "after": 1,
+    "harvest": 3,
+    "speed": 200,
+    "special": [],
+    "root": ""
+  },
+  "eatingplant": {
+    "group": "unique",
+    "author": "Hasudako",
+    "properties": [
+      6,
+      1,
+      1,
+      3,
+      1,
+      4
+    ],
+    "traits": [
+      "Bad",
+      "Food"
+    ],
+    "max": 6,
+    "product": "cactus",
+    "after": 1,
+    "harvest": 4,
+    "speed": 200,
+    "special": [],
+    "root": ""
+  },
+  "beetroots": {
+    "group": "vanilla",
+    "author": "Notch",
+    "properties": [
+      1,
+      0,
+      4,
+      0,
+      1,
+      2
+    ],
+    "traits": [
+      "Red",
+      "Food",
+      "Beetroot"
+    ],
+    "max": 3,
+    "product": "beetroot",
+    "after": 1,
+    "harvest": 3,
+    "speed": 200,
+    "special": [],
+    "root": ""
+  },
+  "dandelion": {
+    "group": "flower",
+    "author": "Notch",
+    "properties": [
+      2,
+      1,
+      1,
+      0,
+      5,
+      1
+    ],
+    "traits": [
+      "Yellow",
+      "Flower"
+    ],
+    "max": 4,
+    "product": "yellow_dye",
+    "after": 3,
+    "harvest": 4,
+    "speed": 200,
+    "special": [],
+    "root": ""
+  },
+  "rose": {
+    "group": "flower",
+    "author": "Notch",
+    "properties": [
+      2,
+      1,
+      1,
+      0,
+      5,
+      1
+    ],
+    "traits": [
+      "Red",
+      "Flower",
+      "Rose"
+    ],
+    "max": 4,
+    "product": "red_dye",
+    "after": 3,
+    "harvest": 4,
+    "speed": 200,
+    "special": [],
+    "root": ""
+  },
+  "blackthorn": {
+    "group": "flower",
+    "author": "Alblaka",
+    "properties": [
+      2,
+      1,
+      1,
+      0,
+      5,
+      1
+    ],
+    "traits": [
+      "Black",
+      "Flower",
+      "Rose"
+    ],
+    "max": 4,
+    "product": "black_dye",
+    "after": 3,
+    "harvest": 4,
+    "speed": 200,
+    "special": [],
+    "root": ""
+  },
+  "tulip": {
+    "group": "flower",
+    "author": "Alblaka",
+    "properties": [
+      2,
+      1,
+      1,
+      0,
+      5,
+      1
+    ],
+    "traits": [
+      "Purple",
+      "Flower",
+      "Tulip"
+    ],
+    "max": 4,
+    "product": "purple_dye",
+    "after": 3,
+    "harvest": 4,
+    "speed": 200,
+    "special": [],
+    "root": ""
+  },
+  "cyazint": {
+    "group": "flower",
+    "author": "Alblaka",
+    "properties": [
+      2,
+      1,
+      1,
+      0,
+      5,
+      1
+    ],
+    "traits": [
+      "Blue",
+      "Flower"
+    ],
+    "max": 4,
+    "product": "cyan_dye",
+    "after": 3,
+    "harvest": 4,
+    "speed": 200,
+    "special": [],
+    "root": ""
+  },
+  "red_mushroom": {
+    "group": "mushroom",
+    "author": "IC2 Team",
+    "properties": [
+      2,
+      0,
+      4,
+      0,
+      0,
+      4
+    ],
+    "traits": [
+      "Red",
+      "Food",
+      "Mushroom"
+    ],
+    "max": 3,
+    "product": "red_mushroom",
+    "after": 1,
+    "harvest": 3,
+    "speed": 200,
+    "special": [],
+    "root": ""
+  },
+  "brown_mushroom": {
+    "group": "mushroom",
+    "author": "IC2 Team",
+    "properties": [
+      2,
+      0,
+      4,
+      0,
+      0,
+      4
+    ],
+    "traits": [
+      "Brown",
+      "Food",
+      "Mushroom"
+    ],
+    "max": 3,
+    "product": "brown_mushroom",
+    "after": 1,
+    "harvest": 3,
+    "speed": 200,
+    "special": [],
+    "root": ""
+  },
+  "oak_sapling": {
+    "group": "sapling",
+    "author": "Speiger",
+    "properties": [
+      3,
+      1,
+      0,
+      4,
+      4,
+      0
+    ],
+    "traits": [
+      "Leaves",
+      "Sapling",
+      "Green"
+    ],
+    "max": 5,
+    "product": "oak_log",
+    "after": 4,
+    "harvest": 5,
+    "speed": 200,
+    "special": [],
+    "root": ""
+  },
+  "spruce_sapling": {
+    "group": "sapling",
+    "author": "Speiger",
+    "properties": [
+      3,
+      1,
+      0,
+      4,
+      4,
+      0
+    ],
+    "traits": [
+      "Leaves",
+      "Sapling",
+      "Green"
+    ],
+    "max": 5,
+    "product": "spruce_log",
+    "after": 4,
+    "harvest": 5,
+    "speed": 200,
+    "special": [],
+    "root": ""
+  },
+  "birch_sapling": {
+    "group": "sapling",
+    "author": "Speiger",
+    "properties": [
+      3,
+      1,
+      0,
+      4,
+      4,
+      0
+    ],
+    "traits": [
+      "Leaves",
+      "Sapling",
+      "Green"
+    ],
+    "max": 5,
+    "product": "birch_log",
+    "after": 4,
+    "harvest": 5,
+    "speed": 200,
+    "special": [],
+    "root": ""
+  },
+  "jungle_sapling": {
+    "group": "sapling",
+    "author": "Speiger",
+    "properties": [
+      3,
+      1,
+      0,
+      4,
+      4,
+      0
+    ],
+    "traits": [
+      "Leaves",
+      "Sapling",
+      "Green"
+    ],
+    "max": 5,
+    "product": "jungle_log",
+    "after": 4,
+    "harvest": 5,
+    "speed": 200,
+    "special": [],
+    "root": ""
+  },
+  "acacia_sapling": {
+    "group": "sapling",
+    "author": "Speiger",
+    "properties": [
+      3,
+      1,
+      0,
+      4,
+      4,
+      0
+    ],
+    "traits": [
+      "Leaves",
+      "Sapling",
+      "Green"
+    ],
+    "max": 5,
+    "product": "acacia_log",
+    "after": 4,
+    "harvest": 5,
+    "speed": 200,
+    "special": [],
+    "root": ""
+  },
+  "dark_oak_sapling": {
+    "group": "sapling",
+    "author": "Speiger",
+    "properties": [
+      3,
+      1,
+      0,
+      4,
+      4,
+      0
+    ],
+    "traits": [
+      "Leaves",
+      "Sapling",
+      "Green"
+    ],
+    "max": 5,
+    "product": "dark_oak_log",
+    "after": 4,
+    "harvest": 5,
+    "speed": 200,
+    "special": [],
+    "root": ""
+  },
+  "ferru": {
+    "group": "metal",
+    "author": "IC2 Team",
+    "properties": [
+      6,
+      2,
+      0,
+      0,
+      1,
+      0
+    ],
+    "traits": [
+      "Gray",
+      "Leaves",
+      "Metal"
+    ],
+    "max": 4,
+    "product": "ic2:small_iron_dust",
+    "after": 2,
+    "harvest": 4,
+    "speed": 200,
+    "special": [],
+    "root": "iron"
+  },
+  "cyprium": {
+    "group": "metal",
+    "author": "IC2 Team",
+    "properties": [
+      6,
+      2,
+      0,
+      0,
+      1,
+      0
+    ],
+    "traits": [
+      "Orange",
+      "Leaves",
+      "Metal"
+    ],
+    "max": 4,
+    "product": "ic2:small_copper_dust",
+    "after": 2,
+    "harvest": 4,
+    "speed": 200,
+    "special": [],
+    "root": "copper"
+  },
+  "stagnium": {
+    "group": "metal",
+    "author": "IC2 Team",
+    "properties": [
+      6,
+      2,
+      0,
+      0,
+      1,
+      0
+    ],
+    "traits": [
+      "Shiny",
+      "Leaves",
+      "Metal"
+    ],
+    "max": 4,
+    "product": "ic2:small_tin_dust",
+    "after": 2,
+    "harvest": 4,
+    "speed": 200,
+    "special": [],
+    "root": "tin"
+  },
+  "plumbiscus": {
+    "group": "metal",
+    "author": "IC2 Team",
+    "properties": [
+      6,
+      2,
+      0,
+      0,
+      1,
+      0
+    ],
+    "traits": [
+      "Dense",
+      "Leaves",
+      "Metal"
+    ],
+    "max": 4,
+    "product": "ic2:small_lead_dust",
+    "after": 2,
+    "harvest": 4,
+    "speed": 200,
+    "special": [],
+    "root": "lead"
+  },
+  "aurelia": {
+    "group": "metal",
+    "author": "IC2 Team",
+    "properties": [
+      6,
+      2,
+      0,
+      0,
+      2,
+      0
+    ],
+    "traits": [
+      "Gold",
+      "Leaves",
+      "Metal"
+    ],
+    "max": 5,
+    "product": "ic2:small_gold_dust",
+    "after": 2,
+    "harvest": 5,
+    "speed": 200,
+    "special": [],
+    "root": "gold"
+  },
+  "shining": {
+    "group": "metal",
+    "author": "IC2 Team",
+    "properties": [
+      6,
+      2,
+      0,
+      0,
+      2,
+      0
+    ],
+    "traits": [
+      "Silver",
+      "Leaves",
+      "Metal"
+    ],
+    "max": 5,
+    "product": "ic2:small_silver_dust",
+    "after": 2,
+    "harvest": 5,
+    "speed": 200,
+    "special": [],
+    "root": "silver"
+  },
+  "blazereed": {
+    "group": "generic",
+    "author": "Mr. Brain",
+    "properties": [
+      6,
+      0,
+      4,
+      1,
+      0,
+      0
+    ],
+    "traits": [
+      "Fire",
+      "Blaze",
+      "Reed",
+      "Sulfur"
+    ],
+    "max": 4,
+    "product": "blaze_powder",
+    "after": 1,
+    "harvest": 4,
+    "speed": 200,
+    "special": [
+      "blaze_rod",
+      "ic2:sulfur_dust"
+    ],
+    "root": ""
+  },
+  "bobs_yer_uncle_ranks_berries": {
+    "group": "generic",
+    "author": "GenerikB",
+    "properties": [
+      11,
+      4,
+      0,
+      8,
+      2,
+      9
+    ],
+    "traits": [
+      "Shiny",
+      "Vine",
+      "Emerald",
+      "Berylium",
+      "Crystal"
+    ],
+    "max": 4,
+    "product": "ic2:bobs_yer_uncle_ranks_berry",
+    "after": 1,
+    "harvest": 4,
+    "speed": 200,
+    "special": [
+      "emerald"
+    ],
+    "root": ""
+  },
+  "corium": {
+    "group": "generic",
+    "author": "Gregorius Techneticies",
+    "properties": [
+      6,
+      0,
+      2,
+      3,
+      1,
+      0
+    ],
+    "traits": [
+      "Cow",
+      "Silk",
+      "Vine"
+    ],
+    "max": 4,
+    "product": "leather",
+    "after": 1,
+    "harvest": 4,
+    "speed": 200,
+    "special": [],
+    "root": ""
+  },
+  "corpse_plant": {
+    "group": "generic",
+    "author": "Mr. Kenny",
+    "properties": [
+      5,
+      0,
+      2,
+      1,
+      0,
+      3
+    ],
+    "traits": [
+      "Toxic",
+      "Undead",
+      "Vine",
+      "Edible",
+      "Rotten"
+    ],
+    "max": 4,
+    "product": "rotten_flesh",
+    "after": 1,
+    "harvest": 4,
+    "speed": 200,
+    "special": [
+      "bone",
+      "bone_meal",
+      "bone_meal"
+    ],
+    "root": ""
+  },
+  "creeper_weed": {
+    "group": "generic",
+    "author": "General Spaz",
+    "properties": [
+      7,
+      3,
+      0,
+      5,
+      1,
+      3
+    ],
+    "traits": [
+      "Creeper",
+      "Vine",
+      "Explosive",
+      "Fire",
+      "Sulfur",
+      "Saltpeter",
+      "Coal"
+    ],
+    "max": 4,
+    "product": "gunpowder",
+    "after": 1,
+    "harvest": 4,
+    "speed": 200,
+    "special": [],
+    "root": ""
+  },
+  "diareed": {
+    "group": "generic",
+    "author": "Diareed",
+    "properties": [
+      12,
+      5,
+      0,
+      10,
+      2,
+      10
+    ],
+    "traits": [
+      "Fire",
+      "Shiny",
+      "Reed",
+      "Coal",
+      "Diamond",
+      "Crystal"
+    ],
+    "max": 4,
+    "product": "ic2:small_diamond_dust",
+    "after": 1,
+    "harvest": 4,
+    "speed": 200,
+    "special": [
+      "diamond"
+    ],
+    "root": ""
+  },
+  "egg_plant": {
+    "group": "generic",
+    "author": "Link",
+    "properties": [
+      6,
+      0,
+      4,
+      1,
+      0,
+      0
+    ],
+    "traits": [
+      "Chicken",
+      "Egg",
+      "Edible",
+      "Feather",
+      "Flower",
+      "Addictive"
+    ],
+    "max": 3,
+    "product": "egg",
+    "after": 2,
+    "harvest": 3,
+    "speed": 900,
+    "special": [
+      "chicken",
+      "feather",
+      "feather",
+      "feather"
+    ],
+    "root": ""
+  },
+  "ender_blossom": {
+    "group": "generic",
+    "author": "RichardG",
+    "properties": [
+      10,
+      5,
+      0,
+      2,
+      1,
+      6
+    ],
+    "traits": [
+      "Ender",
+      "Flower",
+      "Shiny"
+    ],
+    "max": 4,
+    "product": "ic2:ender_pearl_dust",
+    "after": 1,
+    "harvest": 4,
+    "speed": 200,
+    "special": [
+      "ender_pearl",
+      "ender_pearl",
+      "ender_eye"
+    ],
+    "root": ""
+  },
+  "meat_rose": {
+    "group": "generic",
+    "author": "VintageBeef",
+    "properties": [
+      7,
+      0,
+      4,
+      1,
+      3,
+      0
+    ],
+    "traits": [
+      "Edible",
+      "Flower",
+      "Cow",
+      "Chicken",
+      "Pig",
+      "Sheep"
+    ],
+    "max": 4,
+    "product": "pink_dye",
+    "after": 1,
+    "harvest": 4,
+    "speed": 1500,
+    "special": [
+      "beef",
+      "porkchop",
+      "chicken",
+      "mutton"
+    ],
+    "root": ""
+  },
+  "milk_wart": {
+    "group": "generic",
+    "author": "Mr. Brain",
+    "properties": [
+      6,
+      0,
+      3,
+      0,
+      1,
+      0
+    ],
+    "traits": [
+      "Edible",
+      "Milk",
+      "Cow"
+    ],
+    "max": 3,
+    "product": "ic2:milk_wart",
+    "after": 1,
+    "harvest": 3,
+    "speed": 900,
+    "special": [],
+    "root": ""
+  },
+  "oil_berries": {
+    "group": "generic",
+    "author": "Spacetoad",
+    "properties": [
+      9,
+      6,
+      1,
+      2,
+      1,
+      12
+    ],
+    "traits": [
+      "Fire",
+      "Dark",
+      "Reed",
+      "Rotten",
+      "Coal",
+      "Oil"
+    ],
+    "max": 3,
+    "product": "ic2:oil_berry",
+    "after": 1,
+    "harvest": 3,
+    "speed": 200,
+    "special": [],
+    "root": ""
+  },
+  "slime_plant": {
+    "group": "generic",
+    "author": "Neowulf",
+    "properties": [
+      6,
+      3,
+      0,
+      0,
+      0,
+      2
+    ],
+    "traits": [
+      "Slime",
+      "Bouncy",
+      "Sticky",
+      "Bush"
+    ],
+    "max": 4,
+    "product": "slime_ball",
+    "after": 3,
+    "harvest": 4,
+    "speed": 200,
+    "special": [],
+    "root": ""
+  },
+  "spidernip": {
+    "group": "generic",
+    "author": "Mr. Kenny",
+    "properties": [
+      4,
+      2,
+      1,
+      4,
+      1,
+      3
+    ],
+    "traits": [
+      "Toxic",
+      "Silk",
+      "Spider",
+      "Flower",
+      "Ingredient",
+      "Addictive"
+    ],
+    "max": 4,
+    "product": "string",
+    "after": 1,
+    "harvest": 4,
+    "speed": 600,
+    "special": [
+      "spider_eye",
+      "cobweb"
+    ],
+    "root": ""
+  },
+  "tearstalks": {
+    "group": "generic",
+    "author": "Neowulf",
+    "properties": [
+      8,
+      1,
+      2,
+      0,
+      0,
+      0
+    ],
+    "traits": [
+      "Healing",
+      "Nether",
+      "Ingredient",
+      "Reed",
+      "Ghast"
+    ],
+    "max": 4,
+    "product": "ghast_tear",
+    "after": 1,
+    "harvest": 4,
+    "speed": 200,
+    "special": [],
+    "root": ""
+  },
+  "withereed": {
+    "group": "generic",
+    "author": "CovertJaguar",
+    "properties": [
+      8,
+      2,
+      0,
+      4,
+      1,
+      3
+    ],
+    "traits": [
+      "Fire",
+      "Undead",
+      "Reed",
+      "Coal",
+      "Rotten",
+      "Wither"
+    ],
+    "max": 4,
+    "product": "ic2:coal_dust",
+    "after": 1,
+    "harvest": 4,
+    "speed": 200,
+    "special": [
+      "coal",
+      "coal"
+    ],
+    "root": ""
+  }
+}

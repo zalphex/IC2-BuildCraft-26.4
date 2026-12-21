@@ -1,0 +1,1 @@
+{"type":"minecraft:function","environment":"minecraft:default","function":"factorychecks:ic_fuel_burning","structure":"factorychecks:lab","max_ticks":730,"setup_ticks":1,"required":true}

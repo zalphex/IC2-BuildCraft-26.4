@@ -1,0 +1,9 @@
+{
+  "required": true,
+  "minVersion": "0.8.7",
+  "package": "industry.ic2.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["ServerRecipes", "EnderChestLoad", "MatterGrid", "ElectricHull", "BiomeClimate", "StateStrength", "LegacyBlockResistance", "LegacyFluidResistance"],
+  "client": ["FluidFogShader", "AttachedPack"],
+  "injectors": {"defaultRequire": 1}
+}

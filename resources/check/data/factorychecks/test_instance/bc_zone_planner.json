@@ -1,0 +1,1 @@
+{"type":"minecraft:function","environment":"minecraft:default","function":"factorychecks:bc_zone_planner","structure":"factorychecks:lab","max_ticks":650,"setup_ticks":1,"required":true}

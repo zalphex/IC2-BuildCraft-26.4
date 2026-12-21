@@ -1,0 +1,540 @@
+{
+  "crushed": {
+    "copper": [
+      0
+    ],
+    "gold": [
+      1
+    ],
+    "iron": [
+      2
+    ],
+    "lead": [
+      3
+    ],
+    "silver": [
+      4
+    ],
+    "tin": [
+      5
+    ],
+    "uranium": [
+      6
+    ]
+  },
+  "purified": {
+    "copper": [
+      0
+    ],
+    "gold": [
+      1
+    ],
+    "iron": [
+      2
+    ],
+    "lead": [
+      3
+    ],
+    "silver": [
+      4
+    ],
+    "tin": [
+      5
+    ],
+    "uranium": [
+      6
+    ]
+  },
+  "dust": {
+    "bronze": [
+      0
+    ],
+    "clay": [
+      1
+    ],
+    "coal": [
+      2
+    ],
+    "coal_fuel": [
+      3
+    ],
+    "copper": [
+      4
+    ],
+    "diamond": [
+      5
+    ],
+    "energium": [
+      6
+    ],
+    "gold": [
+      7
+    ],
+    "iron": [
+      8
+    ],
+    "lapis": [
+      9
+    ],
+    "lead": [
+      10
+    ],
+    "lithium": [
+      11
+    ],
+    "obsidian": [
+      12
+    ],
+    "silicon_dioxide": [
+      13
+    ],
+    "silver": [
+      14
+    ],
+    "stone": [
+      15
+    ],
+    "sulfur": [
+      16
+    ],
+    "tin": [
+      17
+    ],
+    "small_bronze": [
+      18
+    ],
+    "small_copper": [
+      19
+    ],
+    "small_gold": [
+      20
+    ],
+    "small_iron": [
+      21
+    ],
+    "small_lapis": [
+      22
+    ],
+    "small_lead": [
+      23
+    ],
+    "small_lithium": [
+      24
+    ],
+    "small_obsidian": [
+      25
+    ],
+    "small_silver": [
+      26
+    ],
+    "small_sulfur": [
+      27
+    ],
+    "small_tin": [
+      28
+    ],
+    "tin_hydrated": [
+      29
+    ],
+    "netherrack": [
+      30
+    ],
+    "ender_pearl": [
+      31
+    ],
+    "ender_eye": [
+      32
+    ],
+    "milk": [
+      33
+    ],
+    "emerald": [
+      34
+    ],
+    "small_emerald": [
+      35
+    ],
+    "small_diamond": [
+      36
+    ]
+  },
+  "ingot": {
+    "alloy": [
+      0
+    ],
+    "bronze": [
+      1
+    ],
+    "copper": [
+      2
+    ],
+    "lead": [
+      3
+    ],
+    "silver": [
+      4
+    ],
+    "steel": [
+      5
+    ],
+    "tin": [
+      6
+    ]
+  },
+  "plate": {
+    "bronze": [
+      0
+    ],
+    "copper": [
+      1
+    ],
+    "gold": [
+      2
+    ],
+    "iron": [
+      3
+    ],
+    "lapis": [
+      4
+    ],
+    "lead": [
+      5
+    ],
+    "obsidian": [
+      6
+    ],
+    "steel": [
+      7
+    ],
+    "tin": [
+      8
+    ],
+    "dense_bronze": [
+      9
+    ],
+    "dense_copper": [
+      10
+    ],
+    "dense_gold": [
+      11
+    ],
+    "dense_iron": [
+      12
+    ],
+    "dense_lapis": [
+      13
+    ],
+    "dense_lead": [
+      14
+    ],
+    "dense_obsidian": [
+      15
+    ],
+    "dense_steel": [
+      16
+    ],
+    "dense_tin": [
+      17
+    ]
+  },
+  "casing": {
+    "bronze": [
+      0
+    ],
+    "copper": [
+      1
+    ],
+    "gold": [
+      2
+    ],
+    "iron": [
+      3
+    ],
+    "lead": [
+      4
+    ],
+    "steel": [
+      5
+    ],
+    "tin": [
+      6
+    ]
+  },
+  "misc_resource": {
+    "ashes": [
+      0
+    ],
+    "iridium_ore": [
+      1
+    ],
+    "iridium_shard": [
+      2
+    ],
+    "matter": [
+      3
+    ],
+    "resin": [
+      4
+    ],
+    "slag": [
+      5
+    ],
+    "iodine": [
+      6
+    ],
+    "water_sheet": [
+      7
+    ],
+    "lava_sheet": [
+      8
+    ]
+  },
+  "nuclear": {
+    "uranium": [
+      0,
+      60,
+      100
+    ],
+    "uranium_235": [
+      1,
+      150,
+      100
+    ],
+    "uranium_238": [
+      2,
+      10,
+      90
+    ],
+    "plutonium": [
+      3,
+      150,
+      100
+    ],
+    "mox": [
+      4,
+      300,
+      100
+    ],
+    "small_uranium_235": [
+      5,
+      150,
+      100
+    ],
+    "small_uranium_238": [
+      6,
+      10,
+      90
+    ],
+    "small_plutonium": [
+      7,
+      150,
+      100
+    ],
+    "uranium_pellet": [
+      8,
+      60,
+      100
+    ],
+    "mox_pellet": [
+      9,
+      300,
+      100
+    ],
+    "rtg_pellet": [
+      10,
+      2,
+      90
+    ],
+    "depleted_uranium": [
+      11,
+      10,
+      100
+    ],
+    "depleted_dual_uranium": [
+      12,
+      10,
+      100
+    ],
+    "depleted_quad_uranium": [
+      13,
+      10,
+      100
+    ],
+    "depleted_mox": [
+      14,
+      10,
+      100
+    ],
+    "depleted_dual_mox": [
+      15,
+      10,
+      100
+    ],
+    "depleted_quad_mox": [
+      16,
+      10,
+      100
+    ]
+  },
+  "crafting": {
+    "rubber": [
+      0
+    ],
+    "circuit": [
+      1
+    ],
+    "advanced_circuit": [
+      2
+    ],
+    "alloy": [
+      3
+    ],
+    "iridium": [
+      4
+    ],
+    "coil": [
+      5
+    ],
+    "electric_motor": [
+      6
+    ],
+    "heat_conductor": [
+      7
+    ],
+    "copper_boiler": [
+      8
+    ],
+    "fuel_rod": [
+      9
+    ],
+    "tin_can": [
+      10
+    ],
+    "small_power_unit": [
+      11
+    ],
+    "power_unit": [
+      12
+    ],
+    "carbon_fibre": [
+      13
+    ],
+    "carbon_mesh": [
+      14
+    ],
+    "carbon_plate": [
+      15
+    ],
+    "coal_ball": [
+      16
+    ],
+    "coal_block": [
+      17
+    ],
+    "coal_chunk": [
+      18
+    ],
+    "industrial_diamond": [
+      19
+    ],
+    "plant_ball": [
+      20
+    ],
+    "bio_chaff": [
+      21
+    ],
+    "scrap": [
+      23
+    ],
+    "scrap_box": [
+      24
+    ],
+    "cf_powder": [
+      25
+    ],
+    "raw_crystal_memory": [
+      27
+    ],
+    "iron_shaft": [
+      29
+    ],
+    "steel_shaft": [
+      30
+    ],
+    "wood_rotor_blade": [
+      31
+    ],
+    "iron_rotor_blade": [
+      32
+    ],
+    "steel_rotor_blade": [
+      33
+    ],
+    "carbon_rotor_blade": [
+      34
+    ],
+    "steam_turbine_blade": [
+      35
+    ],
+    "steam_turbine": [
+      36
+    ],
+    "jetpack_attachment_plate": [
+      37
+    ],
+    "coin": [
+      38
+    ],
+    "bronze_rotor_blade": [
+      41
+    ],
+    "bronze_shaft": [
+      42
+    ]
+  },
+  "crop_res": {
+    "coffee_beans": [
+      0
+    ],
+    "coffee_powder": [
+      1
+    ],
+    "fertilizer": [
+      2
+    ],
+    "grin_powder": [
+      3
+    ],
+    "hops": [
+      4
+    ],
+    "weed": [
+      5
+    ],
+    "milk_wart": [
+      6
+    ],
+    "oil_berry": [
+      7
+    ],
+    "bobs_yer_uncle_ranks_berry": [
+      8
+    ]
+  },
+  "block_cutting_blade": {
+    "iron": [
+      0
+    ],
+    "steel": [
+      1
+    ],
+    "diamond": [
+      2
+    ]
+  },
+  "upgrade_kit": {
+    "mfsu": [
+      0
+    ]
+  }
+}

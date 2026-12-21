@@ -1,0 +1,4 @@
+[machines]
+activeChunkRadius = 4
+idleTicks = 40
+newChunksPerTick = 2

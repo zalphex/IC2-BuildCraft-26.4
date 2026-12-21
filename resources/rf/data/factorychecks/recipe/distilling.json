@@ -1,0 +1,10 @@
+{
+  "type": "buildcraft:distilling",
+  "input": "ic2:biomass",
+  "amount": 25,
+  "gas": "ic2:biogas",
+  "upper": 50,
+  "liquid": "minecraft:water",
+  "lower": 20,
+  "energy_mj": 76
+}

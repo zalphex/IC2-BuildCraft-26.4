@@ -1,0 +1,480 @@
+{
+  "minecraft": {
+    "stone": [
+      "stone",
+      "granite",
+      "polished_granite",
+      "diorite",
+      "polished_diorite",
+      "andesite",
+      "polished_andesite"
+    ],
+    "dirt": [
+      "dirt",
+      "coarse_dirt",
+      "podzol"
+    ],
+    "leaves": [
+      "oak_leaves",
+      "spruce_leaves",
+      "birch_leaves",
+      "jungle_leaves"
+    ],
+    "leaves2": [
+      "acacia_leaves",
+      "dark_oak_leaves"
+    ],
+    "log": [
+      "oak_log",
+      "spruce_log",
+      "birch_log",
+      "jungle_log"
+    ],
+    "log2": [
+      "acacia_log",
+      "dark_oak_log"
+    ],
+    "sapling": [
+      "oak_sapling",
+      "spruce_sapling",
+      "birch_sapling",
+      "jungle_sapling",
+      "acacia_sapling",
+      "dark_oak_sapling"
+    ],
+    "planks": [
+      "oak_planks",
+      "spruce_planks",
+      "birch_planks",
+      "jungle_planks",
+      "acacia_planks",
+      "dark_oak_planks"
+    ],
+    "sand": [
+      "sand",
+      "red_sand"
+    ],
+    "quartz_block": [
+      "quartz_block",
+      "chiseled_quartz_block",
+      "quartz_pillar"
+    ],
+    "anvil": [
+      "anvil",
+      "chipped_anvil",
+      "damaged_anvil"
+    ],
+    "wool": [
+      "white_wool",
+      "orange_wool",
+      "magenta_wool",
+      "light_blue_wool",
+      "yellow_wool",
+      "lime_wool",
+      "pink_wool",
+      "gray_wool",
+      "light_gray_wool",
+      "cyan_wool",
+      "purple_wool",
+      "blue_wool",
+      "brown_wool",
+      "green_wool",
+      "red_wool",
+      "black_wool"
+    ],
+    "carpet": [
+      "white_carpet",
+      "orange_carpet",
+      "magenta_carpet",
+      "light_blue_carpet",
+      "yellow_carpet",
+      "lime_carpet",
+      "pink_carpet",
+      "gray_carpet",
+      "light_gray_carpet",
+      "cyan_carpet",
+      "purple_carpet",
+      "blue_carpet",
+      "brown_carpet",
+      "green_carpet",
+      "red_carpet",
+      "black_carpet"
+    ],
+    "stained_hardened_clay": [
+      "white_terracotta",
+      "orange_terracotta",
+      "magenta_terracotta",
+      "light_blue_terracotta",
+      "yellow_terracotta",
+      "lime_terracotta",
+      "pink_terracotta",
+      "gray_terracotta",
+      "light_gray_terracotta",
+      "cyan_terracotta",
+      "purple_terracotta",
+      "blue_terracotta",
+      "brown_terracotta",
+      "green_terracotta",
+      "red_terracotta",
+      "black_terracotta"
+    ],
+    "stained_glass": [
+      "white_stained_glass",
+      "orange_stained_glass",
+      "magenta_stained_glass",
+      "light_blue_stained_glass",
+      "yellow_stained_glass",
+      "lime_stained_glass",
+      "pink_stained_glass",
+      "gray_stained_glass",
+      "light_gray_stained_glass",
+      "cyan_stained_glass",
+      "purple_stained_glass",
+      "blue_stained_glass",
+      "brown_stained_glass",
+      "green_stained_glass",
+      "red_stained_glass",
+      "black_stained_glass"
+    ],
+    "stained_glass_pane": [
+      "white_stained_glass_pane",
+      "orange_stained_glass_pane",
+      "magenta_stained_glass_pane",
+      "light_blue_stained_glass_pane",
+      "yellow_stained_glass_pane",
+      "lime_stained_glass_pane",
+      "pink_stained_glass_pane",
+      "gray_stained_glass_pane",
+      "light_gray_stained_glass_pane",
+      "cyan_stained_glass_pane",
+      "purple_stained_glass_pane",
+      "blue_stained_glass_pane",
+      "brown_stained_glass_pane",
+      "green_stained_glass_pane",
+      "red_stained_glass_pane",
+      "black_stained_glass_pane"
+    ],
+    "prismarine": [
+      "prismarine",
+      "prismarine_bricks",
+      "dark_prismarine"
+    ],
+    "concrete": [
+      "white_concrete",
+      "orange_concrete",
+      "magenta_concrete",
+      "light_blue_concrete",
+      "yellow_concrete",
+      "lime_concrete",
+      "pink_concrete",
+      "gray_concrete",
+      "light_gray_concrete",
+      "cyan_concrete",
+      "purple_concrete",
+      "blue_concrete",
+      "brown_concrete",
+      "green_concrete",
+      "red_concrete",
+      "black_concrete"
+    ],
+    "concrete_powder": [
+      "white_concrete_powder",
+      "orange_concrete_powder",
+      "magenta_concrete_powder",
+      "light_blue_concrete_powder",
+      "yellow_concrete_powder",
+      "lime_concrete_powder",
+      "pink_concrete_powder",
+      "gray_concrete_powder",
+      "light_gray_concrete_powder",
+      "cyan_concrete_powder",
+      "purple_concrete_powder",
+      "blue_concrete_powder",
+      "brown_concrete_powder",
+      "green_concrete_powder",
+      "red_concrete_powder",
+      "black_concrete_powder"
+    ],
+    "cobblestone_wall": [
+      "cobblestone_wall",
+      "mossy_cobblestone_wall"
+    ],
+    "sandstone": [
+      "sandstone",
+      "chiseled_sandstone",
+      "cut_sandstone"
+    ],
+    "red_sandstone": [
+      "red_sandstone",
+      "chiseled_red_sandstone",
+      "cut_red_sandstone"
+    ],
+    "stonebrick": [
+      "stone_bricks",
+      "mossy_stone_bricks",
+      "cracked_stone_bricks",
+      "chiseled_stone_bricks"
+    ],
+    "monster_egg": [
+      "infested_stone",
+      "infested_cobblestone",
+      "infested_stone_bricks",
+      "infested_mossy_stone_bricks",
+      "infested_cracked_stone_bricks",
+      "infested_chiseled_stone_bricks"
+    ],
+    "red_flower": [
+      "poppy",
+      "blue_orchid",
+      "allium",
+      "azure_bluet",
+      "red_tulip",
+      "orange_tulip",
+      "white_tulip",
+      "pink_tulip",
+      "oxeye_daisy"
+    ],
+    "double_plant": [
+      "sunflower",
+      "lilac",
+      "tall_grass",
+      "large_fern",
+      "rose_bush",
+      "peony"
+    ],
+    "tallgrass": [
+      "dead_bush",
+      "short_grass",
+      "fern"
+    ],
+    "sponge": [
+      "sponge",
+      "wet_sponge"
+    ],
+    "stone_slab": [
+      "smooth_stone_slab",
+      "sandstone_slab",
+      "petrified_oak_slab",
+      "cobblestone_slab",
+      "brick_slab",
+      "stone_brick_slab",
+      "nether_brick_slab",
+      "quartz_slab"
+    ],
+    "wooden_slab": [
+      "oak_slab",
+      "spruce_slab",
+      "birch_slab",
+      "jungle_slab",
+      "acacia_slab",
+      "dark_oak_slab"
+    ],
+    "coal": [
+      "coal",
+      "charcoal"
+    ],
+    "fish": [
+      "cod",
+      "salmon",
+      "tropical_fish",
+      "pufferfish"
+    ],
+    "cooked_fish": [
+      "cooked_cod",
+      "cooked_salmon"
+    ],
+    "skull": [
+      "skeleton_skull",
+      "wither_skeleton_skull",
+      "zombie_head",
+      "player_head",
+      "creeper_head",
+      "dragon_head"
+    ],
+    "golden_apple": [
+      "golden_apple",
+      "enchanted_golden_apple"
+    ],
+    "dye": [
+      "ink_sac",
+      "red_dye",
+      "green_dye",
+      "cocoa_beans",
+      "lapis_lazuli",
+      "purple_dye",
+      "cyan_dye",
+      "light_gray_dye",
+      "gray_dye",
+      "pink_dye",
+      "lime_dye",
+      "yellow_dye",
+      "light_blue_dye",
+      "magenta_dye",
+      "orange_dye",
+      "bone_meal"
+    ],
+    "bed": [
+      "white_bed",
+      "orange_bed",
+      "magenta_bed",
+      "light_blue_bed",
+      "yellow_bed",
+      "lime_bed",
+      "pink_bed",
+      "gray_bed",
+      "light_gray_bed",
+      "cyan_bed",
+      "purple_bed",
+      "blue_bed",
+      "brown_bed",
+      "green_bed",
+      "red_bed",
+      "black_bed"
+    ],
+    "banner": [
+      "black_banner",
+      "red_banner",
+      "green_banner",
+      "brown_banner",
+      "blue_banner",
+      "purple_banner",
+      "cyan_banner",
+      "light_gray_banner",
+      "gray_banner",
+      "pink_banner",
+      "lime_banner",
+      "yellow_banner",
+      "light_blue_banner",
+      "magenta_banner",
+      "orange_banner",
+      "white_banner"
+    ]
+  },
+  "ic2": {
+    "tfbp": [
+      "blank",
+      "chilling",
+      "cultivation",
+      "desertification",
+      "flatification",
+      "irrigation",
+      "mushroom"
+    ],
+    "scaffold": [
+      "wood",
+      "reinforced_wood",
+      "iron",
+      "reinforced_iron"
+    ],
+    "cover": [
+      "pump_lv",
+      "pump_mv"
+    ],
+    "upgrade": [
+      "overclocker",
+      "transformer",
+      "energy_storage",
+      "redstone_inverter",
+      "ejector",
+      "advanced_ejector",
+      "pulling",
+      "advanced_pulling",
+      "fluid_ejector",
+      "fluid_pulling",
+      "remote_interface"
+    ],
+    "boat": [
+      "broken_rubber",
+      "rubber",
+      "carbon",
+      "electric"
+    ],
+    "mug": [
+      "empty",
+      "cold_coffee",
+      "dark_coffee",
+      "coffee"
+    ],
+    "sheet": [
+      "resin",
+      "rubber",
+      "wool"
+    ],
+    "foam": [
+      "normal",
+      "reinforced"
+    ],
+    "mining_pipe": [
+      "pipe",
+      "tip"
+    ],
+    "resource": [
+      "basalt",
+      "copper_ore",
+      "lead_ore",
+      "tin_ore",
+      "uranium_ore",
+      "bronze_block",
+      "copper_block",
+      "lead_block",
+      "steel_block",
+      "tin_block",
+      "uranium_block",
+      "reinforced_stone",
+      "machine",
+      "advanced_machine",
+      "reactor_vessel",
+      "silver_block"
+    ],
+    "wall": [
+      "black",
+      "blue",
+      "brown",
+      "cyan",
+      "gray",
+      "green",
+      "light_blue",
+      "light_gray",
+      "lime",
+      "magenta",
+      "orange",
+      "pink",
+      "purple",
+      "red",
+      "white",
+      "yellow"
+    ],
+    "cable": [
+      "copper",
+      "glass",
+      "gold",
+      "iron",
+      "tin",
+      "detector",
+      "splitter"
+    ],
+    "pipe": [
+      "bronze",
+      "steel"
+    ],
+    "painter": [
+      "",
+      "black",
+      "blue",
+      "brown",
+      "cyan",
+      "gray",
+      "green",
+      "light_blue",
+      "light_gray",
+      "lime",
+      "magenta",
+      "orange",
+      "pink",
+      "purple",
+      "red",
+      "white",
+      "yellow"
+    ]
+  }
+}

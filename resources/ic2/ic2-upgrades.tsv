@@ -1,0 +1,42 @@
+steam_kinetic_generator	1	FluidConsuming	FluidProducing	ItemConsuming
+stirling_kinetic_generator	3	FluidConsuming	FluidProducing	ItemConsuming	ItemProducing
+reactor_fluid_port	1	FluidConsuming	FluidProducing
+condenser	1	FluidConsuming	FluidProducing	ItemConsuming	ItemProducing	Transformer
+fluid_bottler	4	EnergyStorage	FluidConsuming	FluidProducing	ItemConsuming	ItemProducing	Processing	Transformer
+liquid_heat_exchanger	3	FluidConsuming	FluidProducing	ItemConsuming	ItemProducing
+pump	4	EnergyStorage	FluidProducing	ItemConsuming	ItemProducing	Processing	Transformer
+solar_distiller	3	FluidProducing	ItemConsuming	ItemProducing
+item_buffer	2	ItemProducing
+magnetizer	4	Augmentable	EnergyStorage	RedstoneSensitive	Transformer
+sorting_machine	3	Transformer
+canner	4	EnergyStorage	FluidConsuming	FluidProducing	ItemConsuming	ItemProducing	Processing	Transformer
+compressor	4	EnergyStorage	ItemConsuming	ItemProducing	Processing	Transformer
+electric_furnace	4	EnergyStorage	ItemConsuming	ItemProducing	Processing	Transformer
+extractor	4	EnergyStorage	ItemConsuming	ItemProducing	Processing	Transformer
+macerator	4	EnergyStorage	ItemConsuming	ItemProducing	Processing	Transformer
+recycler	4	EnergyStorage	ItemConsuming	ItemProducing	Processing	Transformer
+solid_canner	4	EnergyStorage	ItemConsuming	ItemProducing	Processing	Transformer
+blast_furnace	2	FluidConsuming	ItemConsuming	ItemProducing	RedstoneSensitive
+block_cutter	4	EnergyStorage	ItemConsuming	ItemProducing	Processing	Transformer
+thermal_centrifuge	4	EnergyStorage	ItemConsuming	ItemProducing	Processing	RedstoneSensitive	Transformer
+fermenter	2	FluidConsuming	FluidProducing	ItemConsuming	ItemProducing
+induction_furnace	2	ItemConsuming	ItemProducing	RedstoneSensitive
+metal_former	4	EnergyStorage	ItemConsuming	ItemProducing	Processing	Transformer
+ore_washing_plant	4	EnergyStorage	FluidConsuming	ItemConsuming	ItemProducing	Processing	Transformer
+advanced_miner	4	Augmentable	RedstoneSensitive	Transformer
+crop_harvester	4	EnergyStorage	ItemProducing	Transformer
+cropmatron	4	EnergyStorage	FluidConsuming	ItemConsuming	Transformer
+miner	1	ItemConsuming	ItemProducing
+mass_fabricator	4	ItemConsuming	ItemProducing	RedstoneSensitive	Transformer
+uu_assembly_bench	4	ItemConsuming	ItemProducing	Transformer
+matter_generator	4	FluidProducing	ItemConsuming	ItemProducing	RedstoneSensitive	Transformer
+replicator	4	EnergyStorage	FluidConsuming	ItemConsuming	ItemProducing	Processing	RedstoneSensitive	Transformer
+energy_o_mat	1	EnergyStorage	Transformer
+trading_terminal	1	RemotelyAccessible
+electrolyzer	4	FluidConsuming
+tank	4	FluidConsuming	FluidProducing
+chunk_loader	4	EnergyStorage	ItemConsuming	ItemProducing	Transformer
+item_buffer_2	4	ItemConsuming	ItemProducing
+rci_rsh	4	ItemConsuming
+rci_lzh	4	ItemConsuming
+batch_crafter	4	EnergyStorage	ItemConsuming	ItemProducing	Processing	Transformer

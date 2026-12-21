@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "minVersion": "0.8.7",
+  "package": "industry.buildcraft.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["GantryCollisions", "QuarryUpdates", "OilBiomes", "OilResolver", "OilSurface"],
+  "injectors": {"defaultRequire": 1}
+}

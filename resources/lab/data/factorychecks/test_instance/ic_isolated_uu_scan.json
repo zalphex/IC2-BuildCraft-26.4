@@ -1,0 +1,1 @@
+{"type":"minecraft:function","environment":"minecraft:default","function":"factorychecks:ic_isolated_uu_scan","structure":"factorychecks:lab","max_ticks":12500,"setup_ticks":1,"required":true}

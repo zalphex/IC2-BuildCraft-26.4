@@ -1,0 +1,13 @@
+[general]
+updateFactor = 27
+[pipes]
+disable_rf_pipe = true
+powerUseOldMjTexture = true
+[events]
+christmas_chocolate = "DISABLED"
+
+[oil]
+excludedBiomes = ["minecraft:plains", "minecraft:nether_wastes"]
+excludedBiomesIsBlacklist = false
+excludedDimensions = ["minecraft:the_nether"]
+excludedDimensionsIsBlacklist = false

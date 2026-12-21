@@ -1,0 +1,42 @@
+{
+  "re_battery": [
+    10000,
+    100,
+    1
+  ],
+  "advanced_re_battery": [
+    100000,
+    256,
+    2
+  ],
+  "energy_crystal": [
+    1000000,
+    2048,
+    3
+  ],
+  "lapotron_crystal": [
+    10000000,
+    8092,
+    4
+  ],
+  "charging_re_battery": [
+    40000,
+    128,
+    1
+  ],
+  "advanced_charging_re_battery": [
+    400000,
+    1024,
+    2
+  ],
+  "charging_energy_crystal": [
+    4000000,
+    8192,
+    3
+  ],
+  "charging_lapotron_crystal": [
+    40000000,
+    32768,
+    4
+  ]
+}

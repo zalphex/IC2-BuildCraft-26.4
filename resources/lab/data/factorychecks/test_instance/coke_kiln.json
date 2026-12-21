@@ -1,0 +1,1 @@
+{"type":"minecraft:function","environment":"minecraft:default","function":"factorychecks:coke_kiln","structure":"factorychecks:lab","max_ticks":3800,"setup_ticks":1,"required":true}

@@ -1,0 +1,1 @@
+{"type":"minecraft:function","environment":"minecraft:default","function":"factorychecks:crop_spread","structure":"factorychecks:lab","max_ticks":18000,"setup_ticks":1,"required":true}
