@@ -5,7 +5,7 @@ license="Original IndustrialCraft assets belong to their authors. Personal local
 config="ic2.mixins.json"
 [[mods]]
 modId="ic2"
-version="0.2.1"
+version="0.2.2"
 displayName="IndustrialCraft 2 · 26.4"
 authors="Local adaptation"
 credits="IndustrialCraft 2 Team, Alblaka, Player, RichardG, contributors, Faustentian"
@@ -13,10 +13,10 @@ description="Unofficial partial adaptation of IndustrialCraft 2 experimental for
 [[dependencies.ic2]]
 modId="minecraft"
 type="required"
-versionRange="[26.4]"
+versionRange="[26.4,26.5)"
 side="BOTH"
 [[dependencies.ic2]]
 modId="neoforge"
 type="required"
-versionRange="[26.4.0.34-beta,26.4.1)"
+versionRange="[26.4.0.34-beta,)"
 side="BOTH"

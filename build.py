@@ -9,7 +9,7 @@ DEV=ROOT/'.dev'
 SERVER=DEV/'server'
 VERSION='26.4.0.34-beta'
 ART='net/neoforged/neoforge/'+VERSION
-JARS={'ic2':'IndustrialCraft2-26.4-0.2.1.jar','buildcraft':'BuildCraft-26.4-0.2.1.jar','check':'FactoryChecks.jar'}
+JARS={'ic2':'IndustrialCraft2-26.4-0.2.2.jar','buildcraft':'BuildCraft-26.4-0.2.2.jar','check':'FactoryChecks.jar'}
 def prepare():
     DEV.mkdir(exist_ok=True)
     argfile=SERVER/'libraries'/ART/'win_args.txt'

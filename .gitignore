@@ -4,8 +4,8 @@ originals/
 generated/
 build/
 *.jar
-!mods/IndustrialCraft2-26.4-0.2.1.jar
-!mods/BuildCraft-26.4-0.2.1.jar
+!mods/IndustrialCraft2-26.4-0.2.2.jar
+!mods/BuildCraft-26.4-0.2.2.jar
 *.class
 *.zip
 *.log
