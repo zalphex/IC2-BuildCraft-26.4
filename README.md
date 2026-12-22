@@ -6,10 +6,10 @@
 
 ## Скачать оба мода
 
-| Мод | Готовый JAR · версия 0.2.2 |
+| Мод | Готовый JAR · комплект 0.2.3 |
 | --- | --- |
-| **IndustrialCraft 2** · основной мод | [IndustrialCraft2-26.4-0.2.2.jar](https://github.com/zalphex/IC2-BuildCraft-26.4/releases/download/v0.2.2/IndustrialCraft2-26.4-0.2.2.jar) |
-| **BuildCraft** · дополнение к IC2 | [BuildCraft-26.4-0.2.2.jar](https://github.com/zalphex/IC2-BuildCraft-26.4/releases/download/v0.2.2/BuildCraft-26.4-0.2.2.jar) |
+| **IndustrialCraft 2** · основной мод | [IndustrialCraft2-26.4-0.2.3.jar](https://github.com/zalphex/IC2-BuildCraft-26.4/releases/download/v0.2.3/IndustrialCraft2-26.4-0.2.3.jar) |
+| **BuildCraft** · дополнение к IC2 | [BuildCraft-26.4-0.2.2.jar](https://github.com/zalphex/IC2-BuildCraft-26.4/releases/download/v0.2.3/BuildCraft-26.4-0.2.2.jar) |
 
 ## Совместимость
 
@@ -32,7 +32,7 @@ IndustrialCraft 2 работает и отдельно. Для BuildCraft нуж
 
 При обновлении с 0.2.0 сделай резервную копию мира. В 0.2.1 удалены все фасады BuildCraft.
 
-[Релиз 0.2.2](https://github.com/zalphex/IC2-BuildCraft-26.4/releases/tag/v0.2.2) · [JAR в репозитории](mods/)
+[Релиз 0.2.3](https://github.com/zalphex/IC2-BuildCraft-26.4/releases/tag/v0.2.3)
 
 ## Авторы оригиналов
 
